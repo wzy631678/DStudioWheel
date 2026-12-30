@@ -1,0 +1,13 @@
+{
+  "DStudioWheel": {
+    "name": "Depth Studio 魔力转盘每日一抽",
+    "description": "每日签到后自动抽取 Depth Studio 魔力转盘一次，按站点票据提交，支持定时、命令与通知。",
+    "labels": "dstudio,签到,抽奖,每日任务",
+    "version": "1.0.0",
+    "icon": "https://raw.githubusercontent.com/wzy631678/DStudioWheel/main/icons/dstudio.png",
+    "author": "WorkBuddy",
+    "level": 1,
+    "system_version": ">=3.0.0,<4",
+    "plugin_readme": "https://raw.githubusercontent.com/wzy631678/DStudioWheel/main/plugins.v3/dstudiowheel/README.md"
+  }
+}
